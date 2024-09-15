@@ -1,1 +1,1 @@
-Welcome to the ExpenseTrackerGroup3 wiki!
+Welcome to the **ExpenseTrackerGroup3** wiki!
