@@ -1,12 +1,12 @@
-## The desired objectives are the following:
+The desired objectives are the following:
 
-### Login and Register (Users)
+## Login and Register (Users)
 * Password Encrypted
 * JWT authentication
 * Email Reset password
-### Expenses and Income
+## Expenses and Income
 * CRUD for expenses
 * CRUD for Income
-### Domain Logic
+## Domain Logic
 * Monthly Summary
 * Savings Goal
