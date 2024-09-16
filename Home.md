@@ -5,3 +5,5 @@ In this section we will establish and provide our necessary documentation to und
 - Dashboard [Trello](https://trello.com/b/h41A7CNa/expense-tracker-api)
 - Our [Technologies and tools](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/Technologies-and-tools)
 - Our [DoD and DoR](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/DOR-and-DOD)
+- [Branch and naming conventions](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/Branch-and-Commit-Naming-Convention)
+- [Objetives](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/Objectives)
