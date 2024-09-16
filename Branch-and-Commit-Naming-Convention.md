@@ -31,6 +31,7 @@ Commits should be consistent and clear, following this format to ensure every ch
     - **`chore`**: For minor tasks or updates that don’t affect the code logic (e.g., updating dependencies).
     - **`docs`**: For adding or updating documentation about project.  
     - **`test`**: For adding, fixing, or improving tests.
+    - **`build`**: For adding or modifing tools and dependencies for the project
 - **`<short-description>`**: A brief description of what the commit does, preferably in the present tense. It should be clear and concise, not exceeding 72 characters.
 
 ## **3. Git flow**
