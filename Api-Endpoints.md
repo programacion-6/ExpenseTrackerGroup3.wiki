@@ -166,3 +166,32 @@ Parameters:
 **Parameters:**  
 * userId (GUID) - Unique identifier of the user.  
 
+# GoalController
+**POST /goal/{userId} - Add Goal**  
+**Description:** Adds a new financial goal for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* Request body containing the goal information (CreateGoal).  
+
+** PUT /goal/{userId} - Update Goal**  
+**Description:** Updates an existing financial goal for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.  
+* Request body containing the updated goal information (CreateGoal).  
+
+**GET /goal/{userId}/active - Get Active Goals**  
+**Description:** Retrieves all active financial goals for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.  
+
+**GET /goal/{goalId}/progress - Get Goal Progress**  
+**Description:** Retrieves the progress of a specific financial goal.  
+**Parameters:**  
+* goalId (GUID) - Unique identifier of the goal.  
+
+**PUT /goal/{goalId}/progress - Update Goal Progress**  
+**Description:** Updates the progress of a specific financial goal.  
+**Parameters:**  
+* goalId (GUID) - Unique identifier of the goal.
+* amount (decimal) - Amount to update the goal progress.
+
