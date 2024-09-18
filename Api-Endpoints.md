@@ -1,5 +1,5 @@
 # UserController
-* GET /user/{userId} - Get Profile
+**GET /user/{userId} - Get Profile**
 
 Description: Retrieves the profile of a user based on the userId.
 
