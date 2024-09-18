@@ -89,3 +89,57 @@ Parameters:
 * userId (GUID) - Unique identifier of the user.
 
 * Request body containing updated income information.
+
+# ExpenseController
+**POST /expense/{userId} - Add Expense**  
+**Description:** Adds a new expense for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* Request body containing the expense information (CreateExpense).  
+
+**GET /expense/{userId} - Get User Expenses**  
+**Description:** Retrieves expenses for a user based on month and category.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* month (DateTime) - Month for which to retrieve expenses.
+* category (string) - Category of expenses to retrieve.  
+
+**GET /expense/{userId}/all - Get User Expense By Id**  
+**Description:** Retrieves all expenses for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.  
+
+**PUT /expense/{userId} - Update Expense**  
+**Description:** Updates an existing expense for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* Request body containing the updated expense information (CreateExpense).  
+
+**DELETE /expense/{expenseId} - Delete Expense**  
+**Description:** Deletes an expense.  
+**Parameters:**  
+* expenseId (GUID) - Unique identifier of the expense to delete.  
+
+**GET /expense/{userId}/highest-category - Get Highest Expense Category**  
+**Description:** Retrieves the category with the highest expense for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* category (string) - Category to consider.
+
+**GET /expense/{userId}/most-expensive-month - Get Most Expensive Month**  
+**Description:** Retrieves the month with the highest expenses for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* month (DateTime) - Month to consider.  
+
+**GET /expense/{userId}/recurring - Check Recurring Expense**  
+**Description:** Checks for recurring expenses for a user.  
+**Parameters:**
+* userId (GUID) - Unique identifier of the user.  
+
+**GET /expense/{expenseId} - Get Expense by ID**  
+**Description:** Retrieves a specific expense by its ID.  
+**Parameters:**  
+* expenseId (GUID) - Unique identifier of the expense.  
+
+# 
