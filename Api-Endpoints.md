@@ -142,4 +142,27 @@ Parameters:
 **Parameters:**  
 * expenseId (GUID) - Unique identifier of the expense.  
 
-# 
+# BudgetController
+**POST /budget/{userId} - Add Budget**  
+**Description:** Adds a new budget for a user.  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* Request body containing the budget information (CreateBudget).  
+
+**PUT /budget/{userId} - Update Budget**  
+**Description: Updates an existing budget for a user.**  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.
+* Request body containing the updated budget information (CreateBudget).  
+
+**GET /budget/{id}/monthly - Get Monthly Budget**  
+**Description:** Retrieves the monthly budget for a specific user and month.  
+**Parameters:**  
+* id (GUID) - Unique identifier of the user.
+* month (DateTime) - Month for which to retrieve the budget.  
+
+**GET /budget/{userId}/remaining - Get Budget Remaining**  
+**Description: Retrieves the remaining budget for a user.**  
+**Parameters:**  
+* userId (GUID) - Unique identifier of the user.  
+
