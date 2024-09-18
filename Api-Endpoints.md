@@ -7,7 +7,7 @@ Parameters:
 
 userId (GUID) - Unique identifier of the user.
 
-## PUT /user/{userId} - Update Profile
+* PUT /user/{userId} - Update Profile
 
 Description: Updates the user’s profile information.
 
