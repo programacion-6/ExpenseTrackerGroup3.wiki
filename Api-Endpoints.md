@@ -173,7 +173,7 @@ Parameters:
 * userId (GUID) - Unique identifier of the user.
 * Request body containing the goal information (CreateGoal).  
 
-** PUT /goal/{userId} - Update Goal**  
+**PUT /goal/{userId} - Update Goal**  
 **Description:** Updates an existing financial goal for a user.  
 **Parameters:**  
 * userId (GUID) - Unique identifier of the user.  
