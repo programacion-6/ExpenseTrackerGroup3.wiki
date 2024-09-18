@@ -1,5 +1,5 @@
 # UserController
-**GET /user/{userId} - Get Profile**
+**GET /user/{userId}/profile - Get Profile**
 
 Description: Retrieves the profile of a user based on the userId.
 
@@ -7,7 +7,7 @@ Parameters:
 
 * userId (GUID) - Unique identifier of the user.
 
-**PUT /user/{userId} - Update Profile**
+**PUT /user/{userId}/profile - Update Profile**
 
 Description: Updates the user’s profile information.
 
