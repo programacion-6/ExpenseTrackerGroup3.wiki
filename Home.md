@@ -7,3 +7,5 @@ In this section we will establish and provide our necessary documentation to und
 - [DoD and DoR](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/DOR-and-DOD)
 - [Branch and naming conventions](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/Branch-and-Commit-Naming-Convention)
 - [Objetives](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/Objectives)
+- [High level - UML](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/High-Level-%E2%80%90-UML)
+- [API Endpoints](https://github.com/programacion-6/ExpenseTrackerGroup3/wiki/Api-Endpoints)
